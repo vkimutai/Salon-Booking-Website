@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Salon - Book an Appointment</title>
+</head>
+<body>
+    <header>
+        <h1>✂ Glamour Salon</h1>
+        <p><em>Your Beauty, Our Passion</em></p>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="booking.html">Book Appointment</a></li>
+                <li><a href="contacts.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <h2>&#128197; Book an Appointment</h2>
+        <p>Fill in the form below to schedule your visit at Glamour Salon. We'll confirm your appointment within 24 hours.</p>
+        <hr>
+        <!-- Booking Form -->
+        <section>
+            <h3>Appointment Booking Form</h3>
+            <form action="#" method="post">
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend><strong>Personal Information</strong></legend>
+                    <p>
+                        <label for="first-name">First Name: *</label><br>
+                        <input type="text" id="first-name" name="first_name" placeholder="Enter your first name" required size="30">
+                    </p>
+                    <p>
+                        <label for="last-name">Last Name: *</label><br>
+                        <input type="text" id="last-name" name="last_name" placeholder="Enter your last name" required size="30">
+                    </p>
+                    <p>
+                        <label for="email">Email Address: *</label><br>
+                        <input type="email" id="email" name="email" placeholder="yourname@example.com" required size="35">
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number: *</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" required size="20">
+                    </p>
+                    <p>
+                        <label for="gender">Gender:</label><br>
+                        <select id="gender" name="gender">
+                            <option value="">-- Select --</option>
+                            <option value="female">Female</option>
+                            <option value="male">Male</option>
+                            <option value="non-binary">Non-Binary</option>
+                            <option value="prefer-not">Prefer Not to Say</option>
+                        </select>
+                    </p>
+                </fieldset>
+                <br>
+                <!-- Appointment Details -->
+                <fieldset>
+                    <legend><strong>Appointment Details</strong></legend>
+                    <p>
+                        <label for="service-category">Service Category: *</label><br>
+                        <select id="service-category" name="service_category" required>
+                            <option value="">-- Select a Category --</option>
+                            <option value="hair">Hair Services</option>
+                            <option value="color">Color Services</option>
+                            <option value="nails">Nail Services</option>
+                            <option value="skin">Skin &amp; Facial Services</option>
+                            <option value="makeup">Makeup Services</option>
+                            <option value="package">Special Packages</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="specific-service">Specific Service / Package: *</label><br>
+                        <input type="text" id="specific-service" name="specific_service" placeholder="e.g., Women's Haircut, Balayage, Bridal Makeup..." required size="40">
+                    </p>
+                    <p>
+                        <label for="stylist">Preferred Stylist:</label><br>
+                        <select id="stylist" name="stylist">
+                            <option value="">-- No Preference --</option>
+                            <option value="jessica">Jessica R.</option>
+                            <option value="maria">Maria L.</option>
+                            <option value="david">David K.</option>
+                            <option value="priya">Priya S.</option>
+                            <option value="tom">Tom B.</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="appointment-date">Preferred Date: *</label><br>
+                        <input type="date" id="appointment-date" name="appointment_date" required>
+                    </p>
+                    <p>
+                        <label for="appointment-time">Preferred Time: *</label><br>
+                        <select id="appointment-time" name="appointment_time" required>
+                            <option value="">-- Select a Time Slot --</option>
+                            <optgroup label="Morning">
+                                <option value="09:00">9:00 AM</option>
+                                <option value="09:30">9:30 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="10:30">10:30 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="11:30">11:30 AM</option>
+                            </optgroup>
+                            <optgroup label="Afternoon">
+                                <option value="12:00">12:00 PM</option>
+                                <option value="12:30">12:30 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="13:30">1:30 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="14:30">2:30 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="15:30">3:30 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="16:30">4:30 PM</option>
+                            </optgroup>
+                            <optgroup label="Evening">
+                                <option value="17:00">5:00 PM</option>
+                                <option value="17:30">5:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    <p>
+                        <label>Is this your first visit? *</label><br>
+                        <input type="radio" id="first-yes" name="first_visit" value="yes" required>
+                        <label for="first-yes">Yes, first time!</label>
+                        &nbsp;
+                        <input type="radio" id="first-no" name="first_visit" value="no">
+                        <label for="first-no">No, I've been before</label>
+                    </p>
+                </fieldset>
+                <br>
+                <!-- Additional Preferences -->
+                <fieldset>
+                    <legend><strong>Additional Preferences</strong></legend>
+                    <p>
+                        <label>Add-ons you're interested in:</label><br>
+                        <input type="checkbox" id="addon-deep-cond" name="addons" value="deep_conditioning">
+                        <label for="addon-deep-cond">Deep Conditioning Treatment (+$20)</label><br>
+                        <input type="checkbox" id="addon-scalp" name="addons" value="scalp_massage">
+                        <label for="addon-scalp">Scalp Massage (+$15)</label><br>
+                        <input type="checkbox" id="addon-gloss" name="addons" value="gloss_treatment">
+                        <label for="addon-gloss">Gloss / Toning Treatment (+$30)</label><br>
+                        <input type="checkbox" id="addon-nail-art" name="addons" value="nail_art">
+                        <label for="addon-nail-art">Nail Art (+$5 per nail)</label><br>
+                        <input type="checkbox" id="addon-eyebrow" name="addons" value="eyebrow">
+                        <label for="addon-eyebrow">Eyebrow Shaping (+$15)</label>
+                    </p>
+                    <p>
+                        <label for="hair-length">Hair Length (for hair services):</label><br>
+                        <select id="hair-length" name="hair_length">
+                            <option value="">-- Not Applicable --</option>
+                            <option value="short">Short (above chin)</option>
+                            <option value="medium">Medium (chin to shoulder)</option>
+                            <option value="long">Long (below shoulder)</option>
+                            <option value="extra-long">Extra Long (mid-back and beyond)</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="special-notes">Special Requests / Notes:</label><br>
+                        <textarea id="special-notes" name="special_notes" rows="5" cols="50" placeholder="Tell us about your hair goals, allergies, skin concerns, reference photos links, or any other special requests..."></textarea>
+                    </p>
+                    <p>
+                        <label for="how-heard">How did you hear about us?</label><br>
+                        <select id="how-heard" name="how_heard">
+                            <option value="">-- Select --</option>
+                            <option value="google">Google Search</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="friend">Friend or Family</option>
+                            <option value="walk-by">Walked by the Salon</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+                </fieldset>
+                <br>
+                <!-- Agreement -->
+                <fieldset>
+                    <legend><strong>Policy Agreement</strong></legend>
+                    <p>
+                        <input type="checkbox" id="cancellation-policy" name="agree_cancellation" required>
+                        <label for="cancellation-policy">I understand that cancellations must be made at least <strong>24 hours in advance</strong> to avoid a fee. *</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="terms" name="agree_terms" required>
+                        <label for="terms">I agree to the Glamour Salon <a href="#">Terms &amp; Conditions</a> and <a href="#">Privacy Policy</a>. *</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">I'd like to receive promotions, tips, and updates from Glamour Salon by email.</label>
+                    </p>
+                </fieldset>
+                <br>
+                <p>
+                    <input type="submit" value="Submit Booking Request">
+                    &nbsp;
+                    <input type="reset" value="Clear Form">
+                </p>
+                <p><small>* Required fields. Our team will confirm your appointment via email or phone within 24 hours.</small></p>
+            </form>
+        </section>
+        <hr>
+        <!-- Info Section -->
+        <section>
+            <h3>Booking Information</h3>
+            <h4>&#128344; Appointment Hours</h4>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Hours</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday - Friday</td>
+                        <td>9:00 AM – 7:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>8:00 AM – 6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>10:00 AM – 4:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h4>&#128221; Booking Policies</h4>
+            <ul>
+                <li>Appointments are required for all color, bridal, and package services.</li>
+                <li>Walk-ins are welcome for haircuts and nail services based on availability.</li>
+                <li>Please arrive <strong>5-10 minutes early</strong> for your appointment.</li>
+                <li>A late arrival of more than 15 minutes may result in a rescheduled appointment.</li>
+                <li>Cancellations within 24 hours are subject to a <strong>$25 cancellation fee</strong>.</li>
+                <li>No-shows will be charged <strong>50% of the service cost</strong>.</li>
+                <li>Bridal and package bookings require a <strong>50% non-refundable deposit</strong>.</li>
+            </ul>
+            <h4>&#128222; Need Help?</h4>
+            <p>Call us directly: <a href="tel:+12125550199">(212) 555-0199</a><br>
+            Email: <a href="mailto:bookings@glamoursalon.com">bookings@glamoursalon.com</a></p>
+        </section>
+        <hr>
+        <!-- Meet the Team -->
+        <section>
+            <h3>Meet Our Stylists</h3>
+            <p>You can request a preferred stylist when booking. Here's a little about each of our team members:</p>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Stylist</th>
+                        <th>Specialty</th>
+                        <th>Experience</th>
+                        <th>Availability</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jessica R.</td>
+                        <td>Hair Coloring &amp; Balayage</td>
+                        <td>10 years</td>
+                        <td>Mon - Sat</td>
+                    </tr>
+                    <tr>
+                        <td>Maria L.</td>
+                        <td>Haircuts &amp; Keratin Treatments</td>
+                        <td>8 years</td>
+                        <td>Tue - Sun</td>
+                    </tr>
+                    <tr>
+                        <td>David K.</td>
+                        <td>Men's Cuts &amp; Beard Styling</td>
+                        <td>6 years</td>
+                        <td>Mon - Fri</td>
+                    </tr>
+                    <tr>
+                        <td>Priya S.</td>
+                        <td>Facials, Makeup &amp; Skin Care</td>
+                        <td>12 years</td>
+                        <td>Wed - Sun</td>
+                    </tr>
+                    <tr>
+                        <td>Tom B.</td>
+                        <td>Nail Art &amp; Nail Extensions</td>
+                        <td>7 years</td>
+                        <td>Mon - Sat</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><strong>✂ Glamour Salon</strong></p>
+        <p>123 Beauty Lane, Suite 101, New York, NY 10001</p>
+        <p>Phone: <a href="tel:+12125550199">(212) 555-0199</a> | Email: <a href="mailto:info@glamoursalon.com">info@glamoursalon.com</a></p>
+        <nav>
+            <a href="../index.html">Home</a> |
+            <a href="services.html">Services</a> |
+            <a href="booking.html">Booking</a> |
+            <a href="contacts.html">Contact</a>
+        </nav>
+        <p><small>&copy; 2025 Glamour Salon. All Rights Reserved.</small></p>
+    </footer>
+</body>
+</html>
+
+Created pages/contacts.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Salon - Contact Us</title>
+</head>
+<body>
+    <header>
+        <h1>✂ Glamour Salon</h1>
+        <p><em>Your Beauty, Our Passion</em></p>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="booking.html">Book Appointment</a></li>
